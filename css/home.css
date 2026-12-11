@@ -1,30 +1,138 @@
+@font-face {
+  font-family: 'Open Sans';
+  font-weight: 400;
+  font-style: normal;
+  src: url("../fonts/opensans-regular.woff") format("woff");
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  font-size: 10px;
+  font-family: "Open Sans", sans-serif;
+}
+
+body {
+  background-image: radial-gradient(closest-side, #434343 0%, #000 100%);
+  background-repeat: no-repeat;
+  background-color: #000;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  flex: 1;
+  padding: 1rem 2rem 2rem 2rem;
+}
+
 main {
+  flex: 1;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  max-width: 128rem;
+  padding: 2rem;
+}
+
+main #wordmark {
+  height: 4.2rem;
+}
+
+main .description {
+  flex: 1;
+  max-width: 50rem;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  padding: 0 2rem;
+  box-sizing: border-box;
+}
+
+main .description p {
+  font-size: 1.8rem;
+  color: #fff;
+}
+
+main .description a {
+  color: #5d9bc7;
+  text-decoration: none;
+  font-size: 1.6rem;
+}
+
+main .description a:hover, main .description a:active {
+  text-decoration: underline;
+}
+
+main .illustration {
+  flex: 1;
+  max-width: 50rem;
+}
+
+main .illustration img {
+  width: 50rem;
+}
+
+button {
+  background-color: #90bc5c;
+  border: none;
+  border-radius: 0.5rem;
+  color: #000;
+  padding: 1rem 2rem;
+  margin: 1rem 0;
+  font-size: 1.6rem;
+}
+
+button:hover, button:active {
+  background-color: #91ca4e;
+}
+
+footer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  padding: 2rem 2rem 1rem 2rem;
+  font-size: 1.3rem;
+  text-align: center;
+  color: #3c3c3c;
+}
+
+footer nav, footer p {
+  margin: 0.5rem;
+}
+
+footer a {
+  color: #3c3c3c;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+footer nav a {
+  width: 3.2rem;
+  height: 3.2rem;
+  padding: 0;
+}
+
+#footer-social {
   text-align: center;
 }
 
-h1 {
-  font-size: 3.5rem;
-  font-weight: 600;
-  color: #000;
-  padding: 0 1rem;
-  margin: 5rem auto 0 auto;
+#footer-social a {
+  margin: 0.5rem;
 }
 
-h2 {
-  font-size: 2.6rem;
-  font-weight: 600;
-  color: #666;
-  padding: 0 1rem;
-  margin: 0.5rem auto 1.5rem auto;
+#footer-social a img {
+  opacity: 0.2;
 }
 
-#screenshot {
-  width: 80rem;
-  margin: 2rem 1rem;
-}
-
-#get-involved-button {
-  display: block;
-  width: 12rem;
-  margin: 2rem auto;
+#footer-social a img:hover, #footer-social a img:active {
+  opacity: 0.3;
 }
