@@ -1,4 +1,25 @@
-#screenshot {
-  width: calc(100% - 2rem);
-  max-width: 64rem;
+body {
+  min-width: 32rem;
+}
+
+main {
+  flex-direction: column;
+}
+
+main .description {
+  margin-top: 2rem;
+  align-items: center;
+  text-align: center;
+}
+
+main .description #wordmark {
+  height: 3.2rem;
+}
+
+main .illustration {
+  width: 100%;
+}
+
+main .illustration img {
+  width: 100%;
 }

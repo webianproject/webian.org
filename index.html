@@ -5,10 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Webian - The web operating system</title>
     <link rel="icon" href="images/icon.svg" />
-    <link rel="stylesheet" type="text/css" href="css/site.css?v=1" />
-    <link rel="stylesheet" type="text/css" href="css/home.css?v=1" />
-    <link rel="stylesheet" media="(max-width: 959px)" href="css/site-mobile.css?v=1" />
-    <link rel="stylesheet" media="(max-width: 959px)" href="css/home-mobile.css?v=1" />
+    <link rel="stylesheet" type="text/css" href="css/home.css?v=2" />
+    <link rel="stylesheet" media="(max-width: 959px)" href="css/home-mobile.css?v=2" />
     <meta name="description" content="The web operating system." />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@webianproject" />
@@ -17,51 +15,34 @@
     <meta property="og:type" content="website" />
     <meta property="og:url" content="http://webian.org" />
     <meta property="og:image" content="http://webian.org/images/banner.png" />
-    <script src="/js/site.js"></script>
   </head>
 
   <body>
     <header>
-      <button id="menu-button"></button>
-      <img id="logo" src="images/logo.svg" alt="Webian" />
     </header>
 
-    <nav id="main-navigation">
-      <ul id="main-navigation-list">
-        <li><a class="selected" href="/">Home</a></li>
-        <li><a href="/about">About</a></li>
-        <li><a href="/community">Community</a></li>
-        <li><a href="/blog">Blog</a></li>
-      </ul>
-    </nav>
-
     <main>
-      <h1>The web operating system</h1>
-      <h2>Pure web.</h2>
-      <img id="screenshot" src="images/shell_desktop_screenshot.png"
-        alt="Screenshot of a desktop user interface with a grid of icons, a
-        search bar, a taskbar and a power button." />
-      <a id="get-involved-button" href="/community" class="button">Get Involved</a>
+      <div class="illustration">
+        <img id="mockup" src="images/mockup.png" alt="Mockup">
+      </div>
+      <div class="description">
+        <img id="wordmark" src="images/wordmark.svg" alt="Webian"/>
+        <p>The web operating system.</p>
+        <!--<a href="/about">Learn more &#187;</a>-->
+      </div>
+
     </main>
 
     <footer>
-      <nav id="social">
-        <a id="facebook-icon" href="https://www.facebook.com/webianproject/">
-          <img src="/images/facebook_icon.svg" />
-        </a>
-        <a id="github-icon" href="https://github.com/webianproject/">
-          <img src="/images/github_icon.svg" />
-        </a>
-        <a id="twitter-icon" href="https://twitter.com/webianproject">
-          <img src="/images/twitter_icon.svg" />
-        </a>
+      <nav id="footer-social">
+        <a id="github-icon" href="https://github.com/webianproject/" target="_blank"><img src="/images/github_icon-white.svg" alt="GitHub"></a>
+        <a id="mastodon-icon" href="https://mastodon.social/@webian" target="_blank"><img src="/images/mastodon_icon-white.svg" alt="Mastodon"></a>
       </nav>
       <p id="copyright">
-        &copy; <a href="http://tola.me.uk">Ben Francis</a> 2022
+        &copy; <a href="http://tola.me.uk">Ben Francis</a> 2026
       </p>
       <p id="smallprint">
-        Sponsored by <a href="https://krellian.com">Krellian</a>.<br />
-        Webian is not affiliated with Debian, Debian is a registered trademark owned by SPI.
+        Webian is not affiliated with <a href="https://debian.org">Debian</a>, "Debian" is a registered trademark owned by <a href="https://www.spi-inc.org/">SPI</a>.
       </p>
     </footer>
 
